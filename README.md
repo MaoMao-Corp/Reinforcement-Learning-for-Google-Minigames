@@ -48,4 +48,4 @@ Click any game below to explore its agent, training, and gameplay.
 ---
 
 ## 📜 License
-[MIT License](LICENSE)
+[GPL License](LICENSE)
